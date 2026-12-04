@@ -10,42 +10,6 @@ Atuo em projetos autorais com concepção de produto, prototipação, desenvolvi
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
-
-**Front-end**
-
-<div>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" alt="HTML5" title="HTML5" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" alt="CSS3" title="CSS3" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" title="JavaScript" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" title="TypeScript" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="40" alt="Angular" title="Angular" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" width="40" alt="RxJS" title="RxJS" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="40" alt="Bootstrap" title="Bootstrap" />
-</div>
-
-Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integração com APIs REST.
-
-**Back-end em formação**
-
-<div>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" alt="C#" title="C#" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="40" alt="ASP.NET Core" title="ASP.NET Core" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" alt="MySQL" title="MySQL" />
-</div>
-
-**Ferramentas**
-
-<div>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" alt="Git" title="Git" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" alt="GitHub" title="GitHub" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="40" alt="VS Code" title="VS Code" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="40" alt="Visual Studio" title="Visual Studio" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="40" alt="Figma" title="Figma" />
-</div>
-
----
-
 ## 🚀 Projetos em destaque
 
 | Projeto | Descrição |
@@ -56,6 +20,30 @@ Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integra
 | 🍔 [**AK Lanches API**](https://github.com/AndreikSarli/aklanches-api) | API REST em C#, ASP.NET Core, EF Core e MySQL, com JWT e Swagger. |
 
 Le Favo e HYNCK são vitrines de projetos desenvolvidos com assistência de IA; seus códigos originais permanecem privados. Os projetos acadêmicos disponibilizam o código-fonte.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Front-end
+
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="24" height="24" alt="HTML5" /> <strong>HTML5</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="24" height="24" alt="CSS3" /> <strong>CSS3</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="24" height="24" alt="JavaScript" /> <strong>JavaScript</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" /> <strong>TypeScript</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="24" height="24" alt="Angular" /> <strong>Angular</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" width="24" height="24" alt="RxJS" /> <strong>RxJS</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="24" height="24" alt="Bootstrap" /> <strong>Bootstrap</strong>&nbsp;&nbsp;
+</p>
+
+Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integração com APIs REST.
+
+### Back-end em formação
+
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="24" height="24" alt="C#" /> <strong>C#</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="24" height="24" alt="ASP.NET Core" /> <strong>ASP.NET Core</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="24" height="24" alt="MySQL" /> <strong>MySQL</strong>&nbsp;&nbsp;
+</p>
+
+### Ferramentas
+
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="24" height="24" alt="Git" /> <strong>Git</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="24" height="24" alt="GitHub" /> <strong>GitHub</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="24" height="24" alt="VS Code" /> <strong>VS Code</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="24" height="24" alt="Visual Studio" /> <strong>Visual Studio</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="24" height="24" alt="Figma" /> <strong>Figma</strong>&nbsp;&nbsp;
+</p>
 
 ---
 
