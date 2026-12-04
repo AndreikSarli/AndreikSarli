@@ -19,7 +19,7 @@ Atuo em projetos autorais com concepção de produto, prototipação, desenvolvi
 | 🚘 [**Ford Vehicle Dashboard**](https://github.com/AndreikSarli/desafio-sprint-7-angular) | Projeto acadêmico Angular com RxJS, formulários e consumo de API REST. |
 | 🍔 [**AK Lanches API**](https://github.com/AndreikSarli/aklanches-api) | API REST em C#, ASP.NET Core, EF Core e MySQL, com JWT e Swagger. |
 
-Le Favo e HYNCK são vitrines de projetos desenvolvidos com assistência de IA; seus códigos originais permanecem privados. Os projetos acadêmicos disponibilizam o código-fonte.
+Os códigos originais de Le Favo e HYNCK permanecem privados. Os projetos acadêmicos disponibilizam o código-fonte.
 
 ---
 
