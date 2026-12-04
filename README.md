@@ -27,23 +27,29 @@ Os códigos originais de Le Favo e HYNCK permanecem privados. Os projetos acadê
 
 ### Front-end
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="24" height="24" alt="HTML5" /> <strong>HTML5</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="24" height="24" alt="CSS3" /> <strong>CSS3</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="24" height="24" alt="JavaScript" /> <strong>JavaScript</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript" /> <strong>TypeScript</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="24" height="24" alt="Angular" /> <strong>Angular</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" width="24" height="24" alt="RxJS" /> <strong>RxJS</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="24" height="24" alt="Bootstrap" /> <strong>Bootstrap</strong>&nbsp;&nbsp;
-</p>
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" /><br /><sub>HTML5</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" /><br /><sub>CSS3</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" /><br /><sub>JavaScript</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" /><br /><sub>TypeScript</sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="32" height="32" alt="Angular" /><br /><sub>Angular</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" width="32" height="32" alt="RxJS" /><br /><sub>RxJS</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="32" height="32" alt="Bootstrap" /><br /><sub>Bootstrap</sub></td></tr>
+</table>
 
 Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integração com APIs REST.
 
+---
+
 ### Back-end em formação
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="24" height="24" alt="C#" /> <strong>C#</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="24" height="24" alt="ASP.NET Core" /> <strong>ASP.NET Core</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="24" height="24" alt="MySQL" /> <strong>MySQL</strong>&nbsp;&nbsp;
-</p>
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" /><br /><sub>C#</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="32" height="32" alt="ASP.NET Core" /><br /><sub>ASP.NET Core</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" /></picture><br /><sub>MySQL</sub></td></tr>
+</table>
+
+---
 
 ### Ferramentas
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="24" height="24" alt="Git" /> <strong>Git</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="24" height="24" alt="GitHub" /> <strong>GitHub</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="24" height="24" alt="VS Code" /> <strong>VS Code</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="24" height="24" alt="Visual Studio" /> <strong>Visual Studio</strong>&nbsp;&nbsp;  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="24" height="24" alt="Figma" /> <strong>Figma</strong>&nbsp;&nbsp;
-</p>
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br /><sub>Git</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></picture><br /><sub>GitHub</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" /><br /><sub>VS Code</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="32" height="32" alt="Visual Studio" /><br /><sub>Visual Studio</sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td></tr>
+</table>
 
 ---
 
