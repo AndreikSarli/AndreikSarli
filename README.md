@@ -55,7 +55,9 @@ Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integra
 
 ## 🎯 Foco atual
 
-Busco oportunidades como **Desenvolvedor Front-end / Angular Júnior**, com interesse em desenvolvimento de produtos, aprendizado contínuo e evolução para Full Stack.
+Busco oportunidades em desenvolvimento de software, com especial interesse em Front-end, interfaces, experiência do usuário e criação de produtos digitais.
+
+Estou aberto a novos desafios e tecnologias, valorizando a criatividade, a resolução de problemas, a colaboração e o aprendizado contínuo.
 
 ---
 
