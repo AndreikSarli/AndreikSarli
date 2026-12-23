@@ -6,7 +6,7 @@ Sou formado em Desenvolvimento de Sistemas pelo SENAI CIMATEC e concluí a forma
 
 Tenho perfil autodidata, gosto de investigar problemas, aprender novas tecnologias e transformar ideias em soluções funcionais. Minha experiência em suporte técnico fortaleceu minha capacidade de diagnóstico e comunicação.
 
-Atuo em projetos autorais com concepção de produto, prototipação, desenvolvimento assistido por IA, testes e refinamento de interfaces.
+Desenvolvo projetos autorais da concepção à implantação, envolvendo levantamento de requisitos, prototipação, desenvolvimento de software, testes e refinamento da experiência do usuário.
 
 ---
 
@@ -14,8 +14,10 @@ Atuo em projetos autorais com concepção de produto, prototipação, desenvolvi
 
 | Projeto | Descrição |
 | --- | --- |
-| 🍯 [**Le Favo Gestão**](https://github.com/AndreikSarli/le-favo-portfolio) | Sistema de gestão comercial para confeitaria, com Angular, PWA, assistente interativo Favi e testes automatizados. |
-| 💙 [**HYNCK**](https://github.com/AndreikSarli/hynck-portfolio) | Plataforma autoral de conexões humanas, da concepção à implementação de um protótipo Angular apresentado como TCC. |
+| 💙 [**HYNCK**](https://github.com/AndreikSarli/hynck-portfolio) | TCC fullstack: Angular, C#, ASP.NET Core, PostgreSQL e PWA. [Aplicação](https://hynck-tcc.onrender.com/) |
+| 🍯 [**Le Favo Gestão**](https://github.com/AndreikSarli/le-favo-portfolio) | Sistema de gestão comercial para confeitaria, Angular, PWA, assistente contextual Favi e testes automatizados. |
+| 🧩 **AkBag** | Editor visual autoral de interfaces. Vitrine em preparação. |
+| 🛒 [**Le Favo Catálogo**](https://github.com/AndreikSarli/le-favo-portfolio#galeria--le-favo-catálogo-digital) | Cardápio comercial responsivo, carrinho, pedidos via WhatsApp e PWA. [Aplicação](https://le-favo-catalogo.pages.dev/) |
 | 🚘 [**Ford Vehicle Dashboard**](https://github.com/AndreikSarli/desafio-sprint-7-angular) | Projeto acadêmico Angular com RxJS, formulários e consumo de API REST. |
 | 🍔 [**AK Lanches API**](https://github.com/AndreikSarli/aklanches-api) | API REST em C#, ASP.NET Core, EF Core e MySQL, com JWT e Swagger. |
 
@@ -50,6 +52,12 @@ Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integra
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br /><sub>Git</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></picture><br /><sub>GitHub</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" /><br /><sub>VS Code</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="32" height="32" alt="Visual Studio" /><br /><sub>Visual Studio</sub></td></tr>
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td></tr>
 </table>
+
+---
+
+## Práticas de desenvolvimento
+
+Versionamento com Git, branches e merges, documentação, testes funcionais e de regressão, homologação e ferramentas de apoio como ChatGPT, Codex e Claude Code. Minha base de banco de dados é SQL/MySQL; PostgreSQL integra a arquitetura da HYNCK.
 
 ---
 
