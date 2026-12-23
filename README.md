@@ -18,6 +18,8 @@ Plataforma de descoberta, reconhecimento humano e oportunidades. Desenvolvida co
 
 [Acessar aplicação](https://hynck-tcc.onrender.com/)
 
+---
+
 [![Le Favo Catálogo](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/931fe0c2c13be2712c59e94edd52db18cc007834/assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
 
 Aplicação comercial publicada para uma confeitaria real, com catálogo, carrinho e pedidos via WhatsApp.
@@ -26,11 +28,15 @@ Aplicação comercial publicada para uma confeitaria real, com catálogo, carrin
 
 [Acessar catálogo](https://le-favo-catalogo.pages.dev/)
 
+---
+
 [![Le Favo Gestão](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/73123ea9d40073ef3ce007f11a0fad43626b396c/assets/gestao.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-gestão)
 
 Sistema de gestão personalizado para a rotina da confeitaria, com módulos operacionais e o Favi, assistente contextual. Em desenvolvimento.
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="16" height="16" alt="" /> Angular &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="16" height="16" alt="" /> TypeScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="16" height="16" alt="" /> Cloudflare Workers
+
+---
 
 [![AkBag](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/be0f1e7664af3dae99333a4ad76af04435873407/assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
 
