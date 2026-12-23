@@ -58,15 +58,20 @@ Extensão experimental para inspeção, edição visual e personalização de in
 
 <table><tr><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" /></picture><br /><sub>MySQL</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="32" height="32" alt="Google Sheets" /><br /><sub>Google Sheets</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" /><br /><sub>SQLite</sub></td></tr></table>
 
-### Ferramentas
+### Ferramentas de desenvolvimento
 
 <table>
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br /><sub>Git</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></picture><br /><sub>GitHub</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" /><br /><sub>VS Code</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="32" height="32" alt="Visual Studio" /><br /><sub>Visual Studio</sub></td></tr>
-<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td></tr>
-<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" width="32" height="32" alt="DevTools" /><br /><sub>DevTools</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original.svg" width="32" height="32" alt="npm" /><br /><sub>npm</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" width="32" height="32" alt="Swagger" /><br /><sub>Swagger</sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/chrome/chrome-original.svg" width="32" height="32" alt="DevTools" /><br /><sub>DevTools</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original.svg" width="32" height="32" alt="npm" /><br /><sub>npm</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg" width="32" height="32" alt="Swagger" /><br /><sub>Swagger</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" width="32" height="32" alt="Playwright" /><br /><sub>Playwright</sub></td></tr>
 </table>
 
+### Design e prototipação
 
+<table><tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td></tr></table>
+
+### Desenvolvimento assistido por IA
+
+<table><tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/openai/10A37F" width="32" height="32" alt="ChatGPT" /><br /><sub>ChatGPT</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/openai/888888" width="32" height="32" alt="Codex" /><br /><sub>Codex</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="32" height="32" alt="Gemini" /><br /><sub>Gemini</sub></td></tr></table>
 
 ### Implantação e infraestrutura
 
@@ -83,7 +88,7 @@ Extensão experimental para inspeção, edição visual e personalização de in
 
 **Qualidade:** testes funcionais e de regressão, diagnóstico de problemas e homologação.
 
-**Ferramentas de apoio:** VS Code, Visual Studio, Figma, Chrome DevTools, Swagger, npm, ChatGPT e Codex.
+**Desenvolvimento assistido por IA:** utilização de agentes e Agent Skills para planejamento, prototipação, implementação, revisão de código, investigação técnica e validação de sistemas.
 
 ## Projetos acadêmicos
 
