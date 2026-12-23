@@ -16,7 +16,7 @@ Meus projetos são também uma forma de explorar ideias, necessidades reais e di
 
 Plataforma de descoberta, reconhecimento humano e oportunidades. Desenvolvida como TCC fullstack.
 
-Angular · C# · ASP.NET Core · PostgreSQL · PWA
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="16" height="16" alt="" /> Angular &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="16" height="16" alt="" /> C# &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="16" height="16" alt="" /> ASP.NET Core &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="16" height="16" alt="" /> PostgreSQL &nbsp;·&nbsp; PWA
 
 [Acessar aplicação](https://hynck-tcc.onrender.com/)
 
@@ -24,7 +24,7 @@ Angular · C# · ASP.NET Core · PostgreSQL · PWA
 
 Aplicação comercial publicada para uma confeitaria real, com catálogo, carrinho e pedidos via WhatsApp.
 
-HTML · CSS · JavaScript · PWA · Cloudflare Pages
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="16" height="16" alt="" /> HTML &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="16" height="16" alt="" /> CSS &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp;·&nbsp; PWA &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="16" height="16" alt="" /> Cloudflare Pages
 
 [Acessar catálogo](https://le-favo-catalogo.pages.dev/)
 
@@ -32,13 +32,13 @@ HTML · CSS · JavaScript · PWA · Cloudflare Pages
 
 Sistema de gestão personalizado para a rotina da confeitaria, com módulos operacionais e o Favi, assistente contextual. Em desenvolvimento.
 
-Angular · TypeScript · Cloudflare Workers
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="16" height="16" alt="" /> Angular &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="16" height="16" alt="" /> TypeScript &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/cloudflare/F38020" width="16" height="16" alt="" /> Cloudflare Workers
 
 [![AkBag](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/be0f1e7664af3dae99333a4ad76af04435873407/assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
 
 Extensão experimental para inspeção, edição visual e personalização de interfaces diretamente na web.
 
-JavaScript · DOM · CSS
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp;·&nbsp; DOM &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="16" height="16" alt="" /> CSS
 
 ## Formação e desenvolvimento técnico
 
@@ -78,7 +78,13 @@ Serviços utilizados na implantação e infraestrutura dos projetos autorais.
 
 ## Como trabalho
 
-Git e GitHub, branches e merges, prototipação, documentação, testes funcionais e de regressão, investigação de problemas e homologação. Utilizo VS Code, Visual Studio, Figma, Chrome DevTools, Swagger, npm e ferramentas de apoio como ChatGPT e Codex.
+**Versionamento:** Git, GitHub, branches e merges.
+
+**Desenvolvimento:** levantamento de requisitos, prototipação, implementação e documentação.
+
+**Qualidade:** testes funcionais e de regressão, diagnóstico de problemas e homologação.
+
+**Ferramentas de apoio:** VS Code, Visual Studio, Figma, Chrome DevTools, Swagger, npm, ChatGPT e Codex.
 
 Minha base de banco de dados é SQL/MySQL; PostgreSQL integra a arquitetura da HYNCK.
 
@@ -86,6 +92,7 @@ Minha base de banco de dados é SQL/MySQL; PostgreSQL integra a arquitetura da H
 
 - [Ford Vehicle Dashboard](https://github.com/AndreikSarli/desafio-sprint-7-angular) — Angular, RxJS e consumo de API REST.
 - [AK Lanches API](https://github.com/AndreikSarli/aklanches-api) — C#, ASP.NET Core, EF Core, MySQL, JWT e Swagger.
+- [AK Lanches Console](https://github.com/AndreikSarli/AkLanches) — C#, .NET e programação orientada a objetos.
 
 Os códigos dos projetos autorais permanecem privados; os projetos acadêmicos disponibilizam o código-fonte.
 
@@ -93,4 +100,4 @@ Os códigos dos projetos autorais permanecem privados; os projetos acadêmicos d
 
 Busco minha primeira oportunidade como desenvolvedor, com foco em front-end e interesse em ampliar minha experiência fullstack.
 
-[Contato por e-mail](mailto:andreikelsarle@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreikelsarle@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5571997092584)
