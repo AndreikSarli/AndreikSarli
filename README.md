@@ -70,7 +70,9 @@ Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integra
 
 ### Implantação e infraestrutura
 
-<p><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="30" alt="Cloudflare"> &nbsp; Cloudflare Pages e Workers &nbsp; · &nbsp; <img src="https://cdn.simpleicons.org/neon/00E599" width="30" alt="Neon"> &nbsp; Neon &nbsp; · &nbsp; <img src="https://cdn.simpleicons.org/render/46E3B7" width="30" alt="Render"> &nbsp; Render</p>
+<table>
+<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="32" height="32" alt="Cloudflare"><br><sub>Cloudflare</sub><br><sub>Pages / Workers</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/neon/00E599" width="32" height="32" alt="Neon"><br><sub>Neon</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/render/46E3B7" width="32" height="32" alt="Render"><br><sub>Render</sub></td></tr>
+</table>
 
 Serviços utilizados na implantação e infraestrutura dos projetos autorais.
 
