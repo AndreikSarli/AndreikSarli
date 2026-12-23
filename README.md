@@ -4,8 +4,6 @@
 
 Salvador, Bahia — Brasil
 
-Gosto de entender como as coisas funcionam, investigar problemas e encontrar maneiras de resolvê-los através da programação.
-
 Minha trajetória começou no suporte técnico, passou pela formação em Desenvolvimento de Sistemas no SENAI CIMATEC e avançou para o desenvolvimento web pelo Ford Enter. Atualmente, concentro meus estudos em Angular, lógica de programação e desenvolvimento back-end com C#.
 
 Meus projetos são também uma forma de explorar ideias, necessidades reais e diferentes possibilidades de experiência digital.
@@ -74,7 +72,7 @@ Extensão experimental para inspeção, edição visual e personalização de in
 
 <table>
 <tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="32" height="32" alt="Cloudflare"><br><sub>Cloudflare</sub><br><sub>Pages / Workers</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/neon/00E599" width="32" height="32" alt="Neon"><br><sub>Neon</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/render/46E3B7" width="32" height="32" alt="Render"><br><sub>Render</sub></td></tr>
-<tr><td align="center" width="110"><img src="https://cdn.simpleicons.org/vercel/888888" width="32" height="32" alt="Vercel" /><br /><sub>Vercel</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/githubpages/888888" width="32" height="32" alt="GitHub Pages" /><br /><sub>GitHub Pages</sub></td></tr>
+<tr><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/ffffff" /><img src="https://cdn.simpleicons.org/vercel/000000" width="32" height="32" alt="Vercel" /></picture><br /><sub>Vercel</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://cdn.simpleicons.org/github/000000" width="32" height="32" alt="GitHub Pages" /></picture><br /><sub>GitHub Pages</sub></td></tr>
 </table>
 
 ## Como trabalho
