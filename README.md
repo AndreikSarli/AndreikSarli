@@ -91,8 +91,6 @@ Extensão experimental para inspeção, edição visual e personalização de in
 - [AK Lanches API](https://github.com/AndreikSarli/aklanches-api) — C#, ASP.NET Core, EF Core, MySQL, JWT e Swagger.
 - [AK Lanches Console](https://github.com/AndreikSarli/AkLanches) — C#, .NET e programação orientada a objetos.
 
-Os códigos dos projetos autorais permanecem privados; os projetos acadêmicos disponibilizam o código-fonte.
-
 ## Próximo passo
 
 Busco minha primeira oportunidade como desenvolvedor, com foco em front-end e interesse em ampliar minha experiência fullstack.
