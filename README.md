@@ -42,14 +42,41 @@ JavaScript · DOM · CSS
 
 ## Formação e desenvolvimento técnico
 
-| Front-end | Back-end em formação |
-| --- | --- |
-| HTML, CSS, JavaScript, TypeScript | C#, ASP.NET Core |
-| Angular, RxJS, integração com APIs | APIs REST, SQL e MySQL |
+### Front-end
+
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" /><br /><sub>HTML5</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" /><br /><sub>CSS3</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" /><br /><sub>JavaScript</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="32" height="32" alt="TypeScript" /><br /><sub>TypeScript</sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="32" height="32" alt="Angular" /><br /><sub>Angular</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rxjs/rxjs-original.svg" width="32" height="32" alt="RxJS" /><br /><sub>RxJS</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="32" height="32" alt="Bootstrap" /><br /><sub>Bootstrap</sub></td></tr>
+</table>
+
+Base em HTML, CSS, JavaScript e TypeScript; aprofundando Angular, RxJS e integração com APIs REST.
+
+
+### Back-end em formação
+
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" /><br /><sub>C#</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="32" height="32" alt="ASP.NET Core" /><br /><sub>ASP.NET Core</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" /></picture><br /><sub>MySQL</sub></td></tr>
+</table>
+
+
+### Ferramentas
+
+<table>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="32" height="32" alt="Git" /><br /><sub>Git</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></picture><br /><sub>GitHub</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="32" height="32" alt="VS Code" /><br /><sub>VS Code</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" width="32" height="32" alt="Visual Studio" /><br /><sub>Visual Studio</sub></td></tr>
+<tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td></tr>
+</table>
+
+
+
+### Implantação e infraestrutura
+
+<p><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="30" alt="Cloudflare"> &nbsp; Cloudflare Pages e Workers &nbsp; · &nbsp; <img src="https://cdn.simpleicons.org/neon/00E599" width="30" alt="Neon"> &nbsp; Neon &nbsp; · &nbsp; <img src="https://cdn.simpleicons.org/render/46E3B7" width="30" alt="Render"> &nbsp; Render</p>
+
+Serviços utilizados na implantação e infraestrutura dos projetos autorais.
 
 ## Como trabalho
 
-Git e GitHub, branches e merges, prototipação, documentação, testes funcionais e de regressão, investigação de problemas e homologação. Utilizo VS Code, Visual Studio, Figma, DevTools e ferramentas de apoio como ChatGPT, Codex e Claude Code.
+Git e GitHub, branches e merges, prototipação, documentação, testes funcionais e de regressão, investigação de problemas e homologação. Utilizo VS Code, Visual Studio, Figma, Chrome DevTools, Swagger, npm e ferramentas de apoio como ChatGPT e Codex.
 
 Minha base de banco de dados é SQL/MySQL; PostgreSQL integra a arquitetura da HYNCK.
 
