@@ -20,7 +20,7 @@ Plataforma de descoberta, reconhecimento humano e oportunidades. Desenvolvida co
 
 ---
 
-[![Le Favo Catálogo](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/931fe0c2c13be2712c59e94edd52db18cc007834/assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
+[![Le Favo Catálogo](assets/Le-Favo-Catalogo-v3.png)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
 
 Aplicação comercial publicada para uma confeitaria real, com catálogo, carrinho e pedidos via WhatsApp.
 
@@ -30,7 +30,7 @@ Aplicação comercial publicada para uma confeitaria real, com catálogo, carrin
 
 ---
 
-[![Le Favo Gestão](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/73123ea9d40073ef3ce007f11a0fad43626b396c/assets/gestao.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-gestão)
+[![Le Favo Gestão](assets/Le-Favo-Gestao-v6.png)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-gestão)
 
 Sistema de gestão personalizado para a rotina da confeitaria, com módulos operacionais e o Favi, assistente contextual. Em desenvolvimento.
 
