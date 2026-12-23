@@ -34,7 +34,7 @@ Sistema de gestão personalizado para a rotina da confeitaria, com módulos oper
 
 Angular · TypeScript · Cloudflare Workers
 
-[![AkBag](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/a1b97fb67f2ac161debcdc622e43715af71acdba/assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
+[![AkBag](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/be0f1e7664af3dae99333a4ad76af04435873407/assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
 
 Extensão experimental para inspeção, edição visual e personalização de interfaces diretamente na web.
 
