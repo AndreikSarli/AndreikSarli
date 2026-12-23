@@ -12,7 +12,7 @@ Meus projetos são também uma forma de explorar ideias, necessidades reais e di
 
 ## Projetos autorais
 
-[![HYNCK](assets/hynck.svg)](https://github.com/AndreikSarli/hynck-portfolio)
+[![HYNCK](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/d3a168f63d2f2cb759aad4df8eb73a5d43cec19b/assets/hynck.svg)](https://github.com/AndreikSarli/hynck-portfolio)
 
 Plataforma de descoberta, reconhecimento humano e oportunidades. Desenvolvida como TCC fullstack.
 
@@ -20,7 +20,7 @@ Angular · C# · ASP.NET Core · PostgreSQL · PWA
 
 [Acessar aplicação](https://hynck-tcc.onrender.com/)
 
-[![Le Favo Catálogo](assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
+[![Le Favo Catálogo](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/ea1559e0f93fe7bac96f1c6ca4d1b13002fd4a19/assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
 
 Aplicação comercial publicada para uma confeitaria real, com catálogo, carrinho e pedidos via WhatsApp.
 
