@@ -67,11 +67,11 @@ Extensão experimental para inspeção, edição visual e personalização de in
 
 ### Design e prototipação
 
-<table><tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td></tr></table>
+<table><tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" /><br /><sub>Figma</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/canva/00C4CC" width="32" height="32" alt="Canva" /><br /><sub>Canva</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/stitch-color.svg" width="32" height="32" alt="Google Stitch" /><br /><sub>Google Stitch</sub></td></tr></table>
 
 ### Desenvolvimento assistido por IA
 
-<table><tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg" width="32" height="32" alt="ChatGPT" /><br /><sub>ChatGPT</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg" width="32" height="32" alt="Codex" /><br /><sub>Codex</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="32" height="32" alt="Gemini" /><br /><sub>Gemini</sub></td></tr></table>
+<table><tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openai.svg" width="32" height="32" alt="ChatGPT" /><br /><sub>ChatGPT</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/codex.svg" width="32" height="32" alt="Codex" /><br /><sub>Codex</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="32" height="32" alt="Gemini" /><br /><sub>Gemini</sub></td></tr></table>
 
 ### Implantação e infraestrutura
 
