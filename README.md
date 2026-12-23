@@ -12,9 +12,7 @@ Meus projetos são também uma forma de explorar ideias, necessidades reais e di
 
 ## Projetos autorais
 
-### [HYNCK](https://github.com/AndreikSarli/hynck-portfolio)
-
-[<img src="https://raw.githubusercontent.com/AndreikSarli/hynck-portfolio/main/desktop/dashboard-desktop.png" width="640" alt="Dashboard HYNCK">](https://github.com/AndreikSarli/hynck-portfolio)
+[![HYNCK](assets/hynck.svg)](https://github.com/AndreikSarli/hynck-portfolio)
 
 Plataforma de descoberta, reconhecimento humano e oportunidades. Desenvolvida como TCC fullstack.
 
@@ -22,7 +20,7 @@ Angular · C# · ASP.NET Core · PostgreSQL · PWA
 
 [Acessar aplicação](https://hynck-tcc.onrender.com/)
 
-### [Le Favo Catálogo](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
+[![Le Favo Catálogo](assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
 
 Aplicação comercial publicada para uma confeitaria real, com catálogo, carrinho e pedidos via WhatsApp.
 
@@ -30,13 +28,13 @@ HTML · CSS · JavaScript · PWA · Cloudflare Pages
 
 [Acessar catálogo](https://le-favo-catalogo.pages.dev/)
 
-### [Le Favo Gestão](https://github.com/AndreikSarli/le-favo-portfolio)
+[![Le Favo Gestão](assets/gestao.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-gestão)
 
 Sistema de gestão personalizado para a rotina da confeitaria, com módulos operacionais e o Favi, assistente contextual. Em desenvolvimento.
 
 Angular · TypeScript · Cloudflare Workers
 
-### [AkBag](https://github.com/AndreikSarli/akbag-portfolio)
+[![AkBag](assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
 
 Extensão experimental para inspeção, edição visual e personalização de interfaces diretamente na web.
 
