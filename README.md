@@ -38,7 +38,7 @@ Extensão experimental para inspeção, edição visual e personalização de in
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="16" height="16" alt="" /> JavaScript &nbsp;·&nbsp; DOM &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="16" height="16" alt="" /> CSS
 
-## Formação e desenvolvimento técnico
+## Tecnologias e ferramentas
 
 ### Front-end
 
@@ -80,15 +80,17 @@ Extensão experimental para inspeção, edição visual e personalização de in
 <tr><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/ffffff" /><img src="https://cdn.simpleicons.org/vercel/000000" width="32" height="32" alt="Vercel" /></picture><br /><sub>Vercel</sub></td><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://cdn.simpleicons.org/github/000000" width="32" height="32" alt="GitHub Pages" /></picture><br /><sub>GitHub Pages</sub></td></tr>
 </table>
 
-## Como trabalho
+## Meu processo de desenvolvimento
 
-**Versionamento:** Git, GitHub, branches e merges.
+**Planejamento:** levantamento de requisitos, definição de funcionalidades e critérios de aceitação.
 
-**Desenvolvimento:** levantamento de requisitos, prototipação, implementação e documentação.
+**Design e experiência:** prototipação, identidade visual, responsividade e refinamento de interfaces.
 
-**Qualidade:** testes funcionais e de regressão, diagnóstico de problemas e homologação.
+**Desenvolvimento:** implementação, integração, versionamento e documentação.
 
-**Desenvolvimento assistido por IA:** utilização de agentes e Agent Skills para planejamento, prototipação, implementação, revisão de código, investigação técnica e validação de sistemas.
+**Desenvolvimento assistido por IA:** utilização de agentes, Agent Skills e referências técnicas para implementação, investigação e revisão de código.
+
+**Qualidade e entrega:** testes funcionais, regressão, diagnóstico, homologação e implantação.
 
 ## Projetos acadêmicos
 
@@ -96,7 +98,7 @@ Extensão experimental para inspeção, edição visual e personalização de in
 - [AK Lanches API](https://github.com/AndreikSarli/aklanches-api) — C#, ASP.NET Core, EF Core, MySQL, JWT e Swagger.
 - [AK Lanches Console](https://github.com/AndreikSarli/AkLanches) — C#, .NET e programação orientada a objetos.
 
-## Próximo passo
+## Objetivo profissional
 
 Busco minha primeira oportunidade como desenvolvedor, com foco em front-end e interesse em ampliar minha experiência fullstack.
 
