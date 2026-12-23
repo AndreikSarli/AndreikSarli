@@ -20,7 +20,7 @@ Angular · C# · ASP.NET Core · PostgreSQL · PWA
 
 [Acessar aplicação](https://hynck-tcc.onrender.com/)
 
-[![Le Favo Catálogo](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/ea1559e0f93fe7bac96f1c6ca4d1b13002fd4a19/assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
+[![Le Favo Catálogo](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/931fe0c2c13be2712c59e94edd52db18cc007834/assets/catalogo.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-catálogo-digital)
 
 Aplicação comercial publicada para uma confeitaria real, com catálogo, carrinho e pedidos via WhatsApp.
 
@@ -28,13 +28,13 @@ HTML · CSS · JavaScript · PWA · Cloudflare Pages
 
 [Acessar catálogo](https://le-favo-catalogo.pages.dev/)
 
-[![Le Favo Gestão](assets/gestao.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-gestão)
+[![Le Favo Gestão](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/73123ea9d40073ef3ce007f11a0fad43626b396c/assets/gestao.svg)](https://github.com/AndreikSarli/le-favo-portfolio#le-favo-gestão)
 
 Sistema de gestão personalizado para a rotina da confeitaria, com módulos operacionais e o Favi, assistente contextual. Em desenvolvimento.
 
 Angular · TypeScript · Cloudflare Workers
 
-[![AkBag](assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
+[![AkBag](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/a1b97fb67f2ac161debcdc622e43715af71acdba/assets/akbag.svg)](https://github.com/AndreikSarli/akbag-portfolio)
 
 Extensão experimental para inspeção, edição visual e personalização de interfaces diretamente na web.
 
