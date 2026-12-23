@@ -56,9 +56,9 @@ Extensão experimental para inspeção, edição visual e personalização de in
 <tr><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="32" height="32" alt="Node.js" /><br /><sub>Node.js</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/express/888888" width="32" height="32" alt="Express" /><br /><sub>Express</sub></td></tr>
 </table>
 
-### Banco de dados
+### Dados e persistência
 
-<table><tr><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" /></picture><br /><sub>MySQL</sub></td></tr></table>
+<table><tr><td align="center" width="110"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/ffffff" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" /></picture><br /><sub>MySQL</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /><br /><sub>PostgreSQL</sub></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="32" height="32" alt="Google Sheets" /><br /><sub>Google Sheets</sub></td><td align="center" width="110"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" /><br /><sub>SQLite</sub></td></tr></table>
 
 ### Ferramentas
 
@@ -86,8 +86,6 @@ Extensão experimental para inspeção, edição visual e personalização de in
 **Qualidade:** testes funcionais e de regressão, diagnóstico de problemas e homologação.
 
 **Ferramentas de apoio:** VS Code, Visual Studio, Figma, Chrome DevTools, Swagger, npm, ChatGPT e Codex.
-
-Minha base de banco de dados é SQL/MySQL; PostgreSQL integra a arquitetura da HYNCK.
 
 ## Projetos acadêmicos
 
