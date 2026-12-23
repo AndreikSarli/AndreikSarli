@@ -1,10 +1,10 @@
 # Andreik El-Sarli
 
-**Desenvolvedor Front-end | Angular & TypeScript**
+**Desenvolvedor Front-end**
 
 Salvador, Bahia — Brasil
 
-Minha trajetória começou no suporte técnico, passou pela formação em Desenvolvimento de Sistemas no SENAI CIMATEC e avançou para o desenvolvimento web pelo Ford Enter. Atualmente, concentro meus estudos em Angular, lógica de programação e desenvolvimento back-end com C#.
+Minha trajetória começou no suporte técnico, passou pela formação em Desenvolvimento de Sistemas no SENAI CIMATEC e avançou para o desenvolvimento web pelo Ford Enter. Concluí as formações de Front-end e Back-end C# pelo Ford Enter em 2026. Meu foco profissional é o desenvolvimento front-end, com interesse em aprender novas tecnologias e aprofundar minha autonomia técnica.
 
 Meus projetos são também uma forma de explorar ideias, necessidades reais e diferentes possibilidades de experiência digital.
 
@@ -106,6 +106,6 @@ Extensão experimental para inspeção, edição visual e personalização de in
 
 ## Objetivo profissional
 
-Busco minha primeira oportunidade como desenvolvedor, com foco em front-end e interesse em ampliar minha experiência fullstack.
+Busco minha primeira oportunidade como desenvolvedor Front-end, com interesse no desenvolvimento de interfaces e aplicações web, aberto ao aprendizado de novas tecnologias e à evolução profissional contínua.
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreikelsarle@gmail.com) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5571997092584)
