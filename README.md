@@ -15,13 +15,13 @@ Desenvolvo projetos autorais da concepção à implantação, envolvendo levanta
 | Projeto | Descrição |
 | --- | --- |
 | 💙 [**HYNCK**](https://github.com/AndreikSarli/hynck-portfolio) | TCC fullstack: Angular, C#, ASP.NET Core, PostgreSQL e PWA. [Aplicação](https://hynck-tcc.onrender.com/) |
-| 🍯 [**Le Favo Gestão**](https://github.com/AndreikSarli/le-favo-portfolio) | Sistema de gestão comercial para confeitaria, Angular, PWA, assistente contextual Favi e testes automatizados. |
-| 🧩 **AkBag** | Editor visual autoral de interfaces. Vitrine em preparação. |
-| 🛒 [**Le Favo Catálogo**](https://github.com/AndreikSarli/le-favo-portfolio#galeria--le-favo-catálogo-digital) | Cardápio comercial responsivo, carrinho, pedidos via WhatsApp e PWA. [Aplicação](https://le-favo-catalogo.pages.dev/) |
+| 🛒 [**Le Favo Catálogo**](https://github.com/AndreikSarli/le-favo-portfolio#galeria--le-favo-catálogo-digital) | Aplicação comercial publicada: cardápio responsivo, carrinho, pedidos via WhatsApp e PWA. [Aplicação](https://le-favo-catalogo.pages.dev/) |
+| 🍯 [**Le Favo Gestão**](https://github.com/AndreikSarli/le-favo-portfolio) | Sistema de gestão para confeitaria, Angular, PWA e assistente contextual Favi. Em desenvolvimento. |
+| 🧩 [**AkBag**](https://github.com/AndreikSarli/akbag-portfolio) | Extensão autoral para edição visual e inspeção de interfaces web. Em desenvolvimento experimental. |
 | 🚘 [**Ford Vehicle Dashboard**](https://github.com/AndreikSarli/desafio-sprint-7-angular) | Projeto acadêmico Angular com RxJS, formulários e consumo de API REST. |
 | 🍔 [**AK Lanches API**](https://github.com/AndreikSarli/aklanches-api) | API REST em C#, ASP.NET Core, EF Core e MySQL, com JWT e Swagger. |
 
-Os códigos originais de Le Favo e HYNCK permanecem privados. Os projetos acadêmicos disponibilizam o código-fonte.
+Os códigos originais de Le Favo, HYNCK e AkBag permanecem privados. Os projetos acadêmicos disponibilizam o código-fonte.
 
 ---
 
